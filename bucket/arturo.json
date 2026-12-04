@@ -15,5 +15,18 @@
   },
   "bin": [
     "arturo.exe"
-  ]
+  ],
+  "checkver": {
+    "github": "https://github.com/arturo-lang/arturo"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/arturo-lang/arturo/releases/download/v$version/arturo-$version-windows-amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/arturo-lang/arturo/releases/download/v$version/arturo-$version-windows-arm64.zip"
+      }
+    }
+  }
 }
