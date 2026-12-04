@@ -1,15 +1,32 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "description": "Arturo programming language",
   "homepage": "https://arturo-lang.io/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/arturo-lang/arturo/releases/download/v0.10.0/arturo-0.10.0-windows-amd64.zip",
-      "hash": "sha256:77B724D37FC70D3FB5D8D040B3C8EAD103CF8323C1C32A650CCDBA4465DF6D86"
+      "url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-amd64.zip",
+      "hash": "TODO"
+    },
+    "arm64": {
+      "url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-arm64.zip",
+      "hash": "TODO"
     }
   },
   "bin": [
     "arturo.exe"
-  ]
+  ],
+  "checkver": {
+    "github": "https://github.com/arturo-lang/arturo"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/arturo-lang/arturo/releases/download/v$version/arturo-$version-windows-amd64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/arturo-lang/arturo/releases/download/v$version/arturo-$version-windows-arm64.zip"
+      }
+    }
+  }
 }
